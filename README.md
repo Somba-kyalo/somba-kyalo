@@ -128,16 +128,16 @@ My long-term goal is to become a **strong software engineer who understands not 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Somba-kyalo&theme=tokyonight" alt="GitHub Profile Summary" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Somba-kyalo&theme=tokyonight" alt="GitHub Profile Summary" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Somba-kyalo&theme=tokyonight" alt="Repositories Per Language" width="49%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Somba-kyalo&theme=tokyonight" alt="Most Commit Language" width="49%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Somba-kyalo&theme=tokyonight" alt="Repositories Per Language" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Somba-kyalo&theme=tokyonight" alt="Most Commit Language" width="49%">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Somba-kyalo&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%"/>
+  <img src="https://streak-stats.demolab.com/?user=Somba-kyalo&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%">
 </p>
 
 ---
@@ -145,7 +145,7 @@ My long-term goal is to become a **strong software engineer who understands not 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Somba-kyalo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Somba-kyalo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph" width="100%">
 </p>
 
 ---
@@ -153,7 +153,7 @@ My long-term goal is to become a **strong software engineer who understands not 
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Somba-kyalo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Somba-kyalo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" width="100%">
 </p>
 
 ---
