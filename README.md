@@ -1,187 +1,174 @@
 # Hi, I'm Musomba 👋
 
-### Full Stack Developer in Progress | Django Developer | Cybersecurity Enthusiast
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1D4ED8,100:7C3AED&height=200&section=header&text=Samuel%20Musomba&fontSize=45&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineering%20%7C%20Web%20Development%20%7C%20Building%20Solutions&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:1D4ED8,100:7C3AED\&height=200\&section=header\&text=Samuel%20Musomba\&fontSize=45\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=Software%20Engineering%20%7C%20Web%20Development%20%7C%20Building%20Solutions\&descAlignY=60\&descSize=15)" width="100%" />
+\</p>
 
-I'm a **BSc Information Technology student** passionate about software engineering, backend development, cybersecurity, and building practical solutions to real-world problems.
+\<p align="center">   \<a href="[https://github.com/Somba-kyalo](https://github.com/Somba-kyalo)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Building+Web+Applications;Turning+Ideas+Into+Working+Software;Learning.+Building.+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Software+Engineering+Student;Building+Web+Applications;Turning+Ideas+Into+Working+Software;Learning.+Building.+Improving)." alt="Typing SVG" />   \</a> \</p>
 
-I primarily work with **Python and Django**, while continuously expanding my skills across frontend development, databases, APIs, Linux, and software engineering.
-
-* 🎓 BSc Information Technology Student
-* 💻 Building full-stack web applications with Python & Django
-* 🔐 Exploring cybersecurity, Linux, and secure software development
-* 🗄️ Working with SQL, SQLite, and PostgreSQL
-* 🌐 Learning REST API development and modern JavaScript
-* ⚙️ Exploring CI/CD and software deployment
-* 🚀 Goal: Become an industry-ready Full Stack Software Engineer
-* 🌍 Interested in Open Source and collaborative software development
-
-📫 **Email:** [musombasamuel3@gmail.com](mailto:musombasamuel3@gmail.com)
+\<p align="center">   \<a href="[https://github.com/Somba-kyalo](https://github.com/Somba-kyalo)">     \<img src="[https://img.shields.io/badge/GitHub-Somba--kyalo-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Somba--kyalo-181717?style=flat-square\&logo=github)" />   \</a>   \<a href="mailto\:musombasamuel3\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a>   \<img src="[https://komarev.com/ghpvc/?username=Somba-kyalo&style=flat-square&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Somba-kyalo\&style=flat-square\&color=2563EB\&label=PROFILE+VIEWS)" /> \</p>
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-### Languages
+I'm a **BSc Information Technology student** interested in software engineering, web development and building technology that solves real-world problems.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+I enjoy understanding how software works, designing applications, working with databases and turning ideas into functional systems.
 
-### Backend & APIs
+- 🎓 Bachelor of Science in Information Technology.
+- 💻 Interested in software engineering and full-stack development.
+- 🐍 Working with Python and Django.
+- 🌐 Developing my frontend engineering skills.
+- 🗄️ Exploring database design and API development.
+- 🚀 Building practical projects and improving through implementation.
+- 🤝 Interested in collaboration, open source and innovative ideas.
 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge\&logo=json\&logoColor=white)
+**My philosophy:** Understand the problem. Design the solution. Build it. Improve it.
+
+---
+
+## ⚡ Technologies & Tools
+
+### Languages & Web Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,python](https://skillicons.dev/icons?i=html,css,js,python)" /> \</p>
+
+### Frameworks & Libraries
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=django,bootstrap](https://skillicons.dev/icons?i=django,bootstrap)" /> \</p>
 
 ### Databases
 
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,sqlite](https://skillicons.dev/icons?i=postgres,sqlite)" /> \</p>
 
-### Tools & Platforms
+### Development Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,docker](https://skillicons.dev/icons?i=git,github,linux,vscode,docker)" /> \</p>
 
-### Cybersecurity
+### Exploring Next
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF3E00?style=for-the-badge\&logo=hackthebox\&logoColor=white)
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,typescript,tailwind](https://skillicons.dev/icons?i=react,typescript,tailwind)" /> \</p>
 
 ---
 
 ## 🚀 Featured Projects
 
+\<table> \<tr> \<td width="50%" valign="top">
+
 ### 🏠 JengaHomes
 
 **Real Estate Management System**
 
-A Django-based platform designed to manage real estate properties, listings, and related operations.
+A web application designed to manage real estate properties, listings and related operations.
 
-**Focus:** Django • Python • Database Design • Web Development
+**Technologies:** Python · Django · Database Design
 
----
+\</td> \<td width="50%" valign="top">
 
 ### 🎓 SmartHub
 
 **Student Management System**
 
-A comprehensive student management platform designed to handle academic and administrative operations.
+A platform designed to support student management and academic administration.
 
-**Focus:** Django • Python • SQLite/PostgreSQL • Authentication • CRUD
+**Technologies:** Python · Django · SQLite · Authentication
 
----
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 📦 AssetFlow
 
 **IT Asset Management System**
 
-A web-based system for managing organizational IT assets, tracking equipment, and maintaining asset records.
+A web-based solution for tracking organizational equipment and managing asset records.
 
-**Focus:** Django • Python • Database Management • Web Applications
+**Technologies:** Python · Django · Database Management
 
----
+\</td> \<td width="50%" valign="top">
 
-## 📚 Currently Learning
+### 🌐 More Projects
 
-* JavaScript
-* Django REST Framework
-* PostgreSQL & Advanced SQL
-* Linux
-* Cybersecurity
-* CI/CD
-* Software Engineering
-* Open Source Contribution
+**Always Building**
 
----
+I continuously work on improving my engineering skills through practical applications, experiments and new ideas.
 
-## 🎯 Current Direction
+[Explore my repositories →](https://github.com/Somba-kyalo?tab=repositories)
 
-I'm currently focused on developing strong foundations in **software engineering and full-stack development**.
-
-My learning path is centered around:
-
-```text
-Frontend
-HTML → CSS → JavaScript
-          ↓
-Backend
-Python → Django → Django REST Framework
-          ↓
-Databases
-SQL → PostgreSQL
-          ↓
-Engineering
-Git → GitHub → CI/CD → Deployment
-          ↓
-Security
-Linux → Networking → Web Security → Cybersecurity
-```
-
-My long-term goal is to become a **strong software engineer who understands not only how to build applications, but also how the systems behind them work.**
+\</td> \</tr> \</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Somba-kyalo&theme=tokyonight" alt="GitHub Profile Summary" width="100%">
-</p>
+\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Somba-kyalo&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Somba-kyalo\&theme=github_dark)" width="100%" alt="GitHub Profile Summary" /> \</p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Somba-kyalo&theme=tokyonight" alt="Repositories Per Language" width="49%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Somba-kyalo&theme=tokyonight" alt="Most Commit Language" width="49%">
-</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Somba-kyalo&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Somba-kyalo\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" height="180" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Somba-kyalo&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Somba-kyalo\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" height="180" alt="Most Used Languages" /> \</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Somba-kyalo&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%">
-</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Somba-kyalo&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=Somba-kyalo\&theme=github-dark-blue\&hide_border=true)" width="80%" alt="GitHub Contribution Streak" /> \</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Somba-kyalo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph" width="100%">
-</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Somba-kyalo&bg_color=0d1117&color=58a6ff&line=7c3aed&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Somba-kyalo\&bg_color=0d1117\&color=58a6ff\&line=7c3aed\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="Contribution Activity Graph" /> \</p>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Somba-kyalo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" width="100%">
-</p>
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Somba-kyalo&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Somba-kyalo\&theme=darkhub\&no-frame=true\&no-bg=true\&margin-w=8\&row=1\&column=6)" width="100%" alt="GitHub Trophies" /> \</p>
 
 ---
 
-## 🤝 Connect With Me
+## 🎯 What I'm Focused On
 
-<p align="center">
+My current engineering journey is focused on building strong foundations and developing the ability to create software independently.
 
-<a href="https://github.com/Somba-kyalo">
-<img src="https://img.shields.io/badge/GitHub-Somba--kyalo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+```text
+FRONTEND DEVELOPMENT
+HTML → CSS → JavaScript → React → TypeScript
+                         |
+                         ▼
+BACKEND DEVELOPMENT
+Python → Django → Django REST Framework
+                         |
+                         ▼
+DATABASE ENGINEERING
+SQL → PostgreSQL → Database Design
+                         |
+                         ▼
+SOFTWARE ENGINEERING
+Git → Testing → APIs → Deployment
+```
 
-<a href="mailto:musombasamuel3@gmail.com">
-<img src="https://img.shields.io/badge/Email-musombasamuel3%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-</p>
+One step at a time. One project at a time. Continuous improvement.
 
 ---
 
-## 💡 Engineering Philosophy
+## 🤝 Let's Connect
 
-> **Build with purpose. Learn from first principles. Improve continuously.**
+\<p align="center">
+&#x20; \<a href="[https://github.com/Somba-kyalo](https://github.com/Somba-kyalo)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:musombasamuel3\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-I believe good software engineering is not just about writing code. It's about understanding problems, designing reliable systems, writing maintainable software, learning from failure, and continuously improving.
+\<p align="center">
+&#x20; \<i>Open to learning, collaboration and building meaningful software.\</i>
+\</p>
 
 ---
 
-<p align="center">
-  <strong>Code • Learn • Build • Improve • Repeat</strong>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1D4ED8,100:7C3AED&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:1D4ED8,100:7C3AED\&height=100\&section=footer)" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<strong>CODE. BUILD. LEARN. REPEAT. 🚀\</strong>
+\</p>
